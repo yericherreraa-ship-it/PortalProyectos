@@ -1,0 +1,66 @@
+/* Configuración General y Tema Oscuro */
+
+:root {
+    --bg-color: #1a1a2e; /* Fondo Oscuro Profundo */
+    --text-color: #e94560; /* Color de Resalte Vibrante */
+    --button-bg: #0f3460; /* Color de Botón Secundario */
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: white;
+    font-family: var(--font-family);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    transition: background-color 0.5s ease; /* Transición para el cambio de fondo */
+}
+
+.portal-container {
+  text-align: center;
+    padding: 40px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05); /* Ligeramente transparente */
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+h1 {
+    color: var(--text-color);
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+button {
+    background-color: var(--button-bg);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 1.1em;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--text-color); /* Resalte al pasar el ratón */
+    transform: translateY(-3px); /* Efecto 3D sutil */
+    box-shadow: 0 5px 15px rgba(233, 69, 96, 0.5);
+}
+
+.nota {
+    margin-top: 30px;
+    opacity: 0.7;
+    font-size: 0.9em;
+}
+
+/* CLASE AÑADIDA POR JS: efecto de transición */
+.exiting {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
